@@ -61,7 +61,7 @@ x_depart = 0.30   # position horizontale de départ du prototype [m] (0 = à l'a
 du_0 = 0.0        # vitesse initiale [m/s]
 
 # Mesures Tracker
-fichier_tracker = "C:/Users/pharm/OneDrive/Pièces jointes/Projet 1/dossier S13/fichier data tracker.py" #chemin d'accès sur mon ordinateur
+fichier_tracker = "Tracker(données).txt" #chemin d'accès sur mon ordinateur
 sens_x = -1       # -1 : dans la vidéo, x diminue quand le véhicule va vers P2
 
 
